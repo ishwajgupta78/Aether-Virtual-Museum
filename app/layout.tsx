@@ -3,8 +3,9 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
+  title: 'Aether Museum | Immersive 3D Gestalt Virtual Exhibition',
+  description:
+    'Explore Aether Museum, an immersive virtual exhibition of procedural art, spatial design, and Gestalt perception.',
   generator: 'v0.app',
   icons: {
     icon: [
